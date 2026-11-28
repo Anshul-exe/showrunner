@@ -14,6 +14,18 @@ The problems this answers are public ones, listed with sources in
 [docs/problem-map.md](docs/problem-map.md). Customers are fictional: `acme-tv` and
 `nordic-sports`.
 
+## Walkthrough
+
+The whole platform in 58 seconds: a customer onboarded from one YAML file, a real
+incident triaged by agents and fixed with one `/approve`, the change lanes and the CI
+guardrails.
+
+
+
+https://github.com/user-attachments/assets/56359a1f-eb4a-4e73-9580-d5f51e150998
+
+
+
 ## The platform
 
 <img alt="Showrunner on AWS: viewers reach a per-customer API Gateway and catalog-api Lambda in private subnets; Lambda uses a shared Valkey cache and a per-customer DynamoDB table via a gateway endpoint, and reaches the vendor and AppConfig through a NAT instance in a public subnet; CloudWatch alarms go through EventBridge to the Step Functions incident loop, which talks to GitHub and changes only AppConfig flags" src="docs/diagrams/01-platform.png">
